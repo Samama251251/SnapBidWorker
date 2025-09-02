@@ -1,7 +1,7 @@
 import { Hono } from "hono";
 import { DurableObject } from "cloudflare:workers";
 
-export class MyDurableObject extends DurableObject<Env> {
+export class WebSocketHibernationServer extends DurableObject<Env> {
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
   }
